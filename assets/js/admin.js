@@ -293,8 +293,8 @@ function formSettings(box){
   if (!C.inquiry) C.inquiry = {enabled:true, endpoint:'', notifyEmail:''};
   box.innerHTML = `<div class="card"><h2>Biểu mẫu "Gửi yêu cầu"</h2><p class="hint">GitHub Pages không có máy chủ nên không tự gửi email được. Có 2 cách:</p>
     <ul class="alerts" style="margin-bottom:16px"><li class="green"><b>Cách đơn giản (mặc định):</b> để trống ô bên dưới. Khi khách bấm gửi, máy khách mở email soạn sẵn gửi tới địa chỉ email công ty.</li>
-    <li class="green"><b>Cách chuyên nghiệp:</b> tạo tài khoản miễn phí tại formspree.io (đăng ký bằng email công ty), tạo một form và dán link dạng <code>https://formspree.io/f/xxxxxxx</code> vào ô bên dưới. Yêu cầu của khách sẽ tự gửi vào email công ty, khách không cần mở ứng dụng email.</li></ul>
-    ${renderFields([{k:'inquiry.enabled', t:'bool', l:'Hiển thị biểu mẫu trên website'}, {k:'inquiry.endpoint', t:'text', l:'Link nhận form (Formspree) – để trống nếu dùng cách đơn giản', full:true}], [])}</div>`;
+    <li class="green"><b>Cách chuyên nghiệp:</b> dán link <code>https://formsubmit.co/ajax/EMAIL-CÔNG-TY</code> (dịch vụ FormSubmit miễn phí, lần đầu cần bấm nút kích hoạt trong email FormSubmit gửi tới) hoặc link Formspree dạng <code>https://formspree.io/f/xxxxxxx</code> vào ô bên dưới. Yêu cầu của khách sẽ tự gửi vào email công ty, khách không cần mở ứng dụng email.</li></ul>
+    ${renderFields([{k:'inquiry.enabled', t:'bool', l:'Hiển thị biểu mẫu trên website'}, {k:'inquiry.endpoint', t:'text', l:'Link nhận form (FormSubmit hoặc Formspree) – để trống nếu dùng cách đơn giản', full:true}], [])}</div>`;
 }
 
 function settings(box){

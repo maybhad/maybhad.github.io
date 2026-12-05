@@ -292,8 +292,9 @@ async function submit(e){
   if (ep) {
     note.textContent = u('sending');
     try {
-      const r = await fetch(ep, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify({...data, _subject:'Website inquiry: ' + data.name, _replyto:data.email})});
-      if (!r.ok) throw new Error(r.status);
+      const r = await fetch(ep, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify({...data, _subject:'Website inquiry: ' + data.name, _replyto:data.email, _template:'table', _captcha:'false'})});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.success === false || j.success === 'false') throw new Error(j.message || r.status);
       note.textContent = u('sent'); note.classList.add('ok'); f.reset(); return;
     } catch(err) { /* fall through to email */ }
   }
