@@ -278,8 +278,20 @@ function dashboard(box){
   if (!alerts.length) alerts.push(['green', 'Không có cảnh báo nào.']);
   const k = (n, l) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`;
   box.innerHTML = `<div class="kpis">${k(P.filter(p=>p.show!==false).length + '/' + P.length, 'Sản phẩm đang hiển thị')}${k((C.gallery||[]).length, 'Ảnh nhà xưởng')}${k((C.machines?.items||[]).reduce((a,i)=>a+(+i.qty||0),0), 'Tổng số máy')}${k(certs.filter(c=>c.show!==false).length, 'Chứng nhận hiển thị')}</div>
+  <div class="card"><h2>Lượt truy cập website</h2><p class="hint">Đếm từ khi gắn bộ đếm (05/12/2026). Mỗi lần mở trang trong một phiên trình duyệt tính 1 lượt.</p><div class="kpis" id="visitKpis" style="margin:0"><div class="kpi"><span>Đang tải…</span></div></div></div>
   <div class="card"><h2>Cần chú ý</h2><p class="hint"></p><ul class="alerts">${alerts.map(([c,t]) => `<li class="${c}">${esc(t)}</li>`).join('')}</ul></div>
   <div class="card"><h2>Hướng dẫn nhanh</h2><p class="hint">Chọn mục ở menu bên trái, sửa nội dung, rồi bấm <b>Lưu thay đổi</b>. Mỗi chữ có 2 ô: EN (tiếng Anh, khách nước ngoài xem mặc định) và VI (tiếng Việt). Mở "Xem website" ở tab mới để kiểm tra; tải lại tab đó sau khi lưu.</p></div>`;
+  loadVisits();
+}
+
+async function loadVisits(){
+  const el = document.getElementById('visitKpis'); if (!el) return;
+  const day = 'day-' + new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Ho_Chi_Minh'}).format(new Date()).replace(/-/g,'');
+  const get = async k => { try { const r = await fetch(`https://abacus.jasoncameron.dev/get/bhad-garment-maybhad/${k}`); if (!r.ok) return 0; return +(await r.json()).value || 0; } catch(e) { return null; } };
+  const [v, u, d] = await Promise.all([get('views'), get('visitors'), get(day)]);
+  if (v === null) { el.innerHTML = '<p class="hint">Không tải được số liệu (có thể do mạng). Thử lại sau.</p>'; return; }
+  const k = (n, l) => `<div class="kpi"><b>${Number(n).toLocaleString('vi-VN')}</b><span>${l}</span></div>`;
+  el.innerHTML = k(v, 'Tổng lượt truy cập') + k(u, 'Khách truy cập (không trùng)') + k(d, 'Lượt truy cập hôm nay');
 }
 
 function sectionsEditor(box){

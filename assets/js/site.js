@@ -8,7 +8,7 @@ const UI = {
     sending:'Sending…',sent:'Thank you. Your inquiry has been sent and our team will contact you soon.',
     fail:'We could not send the form from this page. Please email us directly at ',required:'Please fill in your name, a valid email and a message.',
     address:'Address',phone:'Phone',email:'Email',hours:'Working hours',founded:'Founded',kicker:'Since {y} · Thanh Hoa, Vietnam',
-    validUntil:'Valid until',other:'Other',explore:'Explore',backTop:'Back to top ↑',view:'View',featured:'Featured',failDirect:'Sorry, your inquiry could not be sent right now. Please try again in a moment or email us directly at ',mailOpened:'Your email app has opened with the inquiry. Please press Send there. If nothing opened, email us at ',call:'Call',m2:'m²',noItems:'No items in this category yet.',rights:'All rights reserved.'},
+    validUntil:'Valid until',other:'Other',explore:'Explore',backTop:'Back to top ↑',view:'View',featured:'Featured',visits:'Page views',visitors:'Visitors',today:'Today',failDirect:'Sorry, your inquiry could not be sent right now. Please try again in a moment or email us directly at ',mailOpened:'Your email app has opened with the inquiry. Please press Send there. If nothing opened, email us at ',call:'Call',m2:'m²',noItems:'No items in this category yet.',rights:'All rights reserved.'},
   vi:{nav:{about:'Giới thiệu',capacity:'Năng lực',markets:'Thị trường',process:'Quy trình',facility:'Nhà xưởng',machines:'Máy móc',products:'Sản phẩm',certificates:'Chứng nhận',contact:'Liên hệ'},
     contactUs:'Liên hệ',mission:'Sứ mệnh',vision:'Tầm nhìn',annualCapacity:'Công suất hằng năm',workforce:'Lao động',people:'người',lines:'chuyền may',
     machine:'Thiết bị',qty:'SL',total:'Tổng cộng',showMore:'Xem thêm',showLess:'Thu gọn',all:'Tất cả',openMap:'Mở Google Maps',
@@ -16,8 +16,28 @@ const UI = {
     sending:'Đang gửi…',sent:'Cảm ơn bạn. Yêu cầu đã được gửi, chúng tôi sẽ liên hệ sớm.',
     fail:'Không gửi được biểu mẫu từ trang này. Vui lòng email trực tiếp cho chúng tôi: ',required:'Vui lòng nhập họ tên, email hợp lệ và nội dung.',
     address:'Địa chỉ',phone:'Điện thoại',email:'Email',hours:'Giờ làm việc',founded:'Thành lập',kicker:'Từ năm {y} · Thanh Hóa, Việt Nam',
-    validUntil:'Hiệu lực đến',other:'Khác',explore:'Khám phá',backTop:'Lên đầu trang ↑',view:'Xem',featured:'Nổi bật',failDirect:'Xin lỗi, chưa gửi được yêu cầu. Vui lòng thử lại sau ít phút hoặc email trực tiếp cho chúng tôi: ',mailOpened:'Ứng dụng email đã mở với nội dung yêu cầu, vui lòng bấm Gửi. Nếu không thấy, hãy email cho chúng tôi: ',call:'Gọi',m2:'m²',noItems:'Chưa có sản phẩm trong nhóm này.',rights:'Bảo lưu mọi quyền.'}
+    validUntil:'Hiệu lực đến',other:'Khác',explore:'Khám phá',backTop:'Lên đầu trang ↑',view:'Xem',featured:'Nổi bật',visits:'Lượt truy cập',visitors:'Khách truy cập',today:'Hôm nay',failDirect:'Xin lỗi, chưa gửi được yêu cầu. Vui lòng thử lại sau ít phút hoặc email trực tiếp cho chúng tôi: ',mailOpened:'Ứng dụng email đã mở với nội dung yêu cầu, vui lòng bấm Gửi. Nếu không thấy, hãy email cho chúng tôi: ',call:'Gọi',m2:'m²',noItems:'Chưa có sản phẩm trong nhóm này.',rights:'Bảo lưu mọi quyền.'}
 };
+const COUNTER = 'https://abacus.jasoncameron.dev', CNS = 'bhad-garment-maybhad';
+let VC = null;
+const vnDay = () => new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Ho_Chi_Minh'}).format(new Date()).replace(/-/g,'');
+async function counter(){
+  let ss = null, ls = null; try { ss = sessionStorage; ls = localStorage; } catch(e) {}
+  const newSession = !ss?.getItem('bhad_seen'), newVisitor = !ls?.getItem('bhad_visitor');
+  const call = async (op, key) => { const r = await fetch(`${COUNTER}/${op}/${CNS}/${key}`); if (r.status === 404) return 0; const j = await r.json(); return +j.value || 0; };
+  try {
+    const day = 'day-' + vnDay();
+    const [views, visitors, today] = await Promise.all([
+      call(newSession ? 'hit' : 'get', 'views'), call(newVisitor ? 'hit' : 'get', 'visitors'), call(newSession ? 'hit' : 'get', day)]);
+    try { ss?.setItem('bhad_seen', '1'); ls?.setItem('bhad_visitor', '1'); } catch(e) {}
+    VC = {views, visitors, today}; showCounter();
+  } catch(e) { console.warn('Visit counter unavailable', e); }
+}
+function showCounter(){
+  const el = $('#visits'); if (!el || !VC) return;
+  el.innerHTML = `<span>${esc(u('visits'))}: <b>${fmt(VC.views)}</b></span><span>${esc(u('visitors'))}: <b>${fmt(VC.visitors)}</b></span><span>${esc(u('today'))}: <b>${fmt(VC.today)}</b></span>`;
+  el.hidden = false;
+}
 const NAV = ['about','capacity','markets','process','facility','machines','products','certificates','contact'];
 const MK_COLORS = ['#1446c4','#8fd0ff','#07142e','#b9c3d6','#5b7fe0','#2f3b57'];
 const GPAGE = 10;
@@ -261,7 +281,7 @@ function countUp(el){
 function render(){
   document.documentElement.lang = lang;
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
-  sections(); hero(); about(); highlights(); leaders(); capacity(); donut(); quote(); process(); gallery(); machines(); products(); certs(); contact(); footer();
+  sections(); hero(); about(); highlights(); leaders(); capacity(); donut(); quote(); process(); gallery(); machines(); products(); certs(); contact(); footer(); showCounter();
   reveal();
 }
 
@@ -329,7 +349,7 @@ function bind(){
 load().then(c => {
   C = c; lang = store.get('bhad_lang') || C.meta?.defaultLang || 'en';
   if (!UI[lang]) lang = 'en';
-  bind(); render();
+  bind(); render(); counter();
   if (!/github\.io$/.test(location.hostname) && !/\.[a-z]{2,}$/.test(location.hostname) || /claude/.test(location.hostname)) $('#adminLink').hidden = false;
   const fab = $('#fab'); addEventListener('scroll', () => fab.classList.toggle('show', scrollY > innerHeight * .8), {passive:true});
   $('#heroDots').onclick = e => { const b = e.target.closest('button'); if (b) slide(+b.dataset.i); };
