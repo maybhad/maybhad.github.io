@@ -1,0 +1,2342 @@
+{
+ "meta": {
+  "siteTitle": "BHAD Garment JSC — Apparel Manufacturer in Vietnam",
+  "description": "BHAD Garment Joint Stock Company: export garment manufacturer in Thanh Hoa, Vietnam. Outerwear, padded jackets, fleece, knits and women's fashion for US, Korean and European brands.",
+  "defaultLang": "en"
+ },
+ "company": {
+  "name": "BHAD Garment Joint Stock Company",
+  "nameVi": "Công ty Cổ phần May BHAD",
+  "short": "BHAD Garment",
+  "founded": "2011-06-16",
+  "address": {
+   "en": "Hien Tay Hamlet, Quang Binh Commune, Thanh Hoa Province, Vietnam",
+   "vi": "Thôn Hiền Tây, xã Quảng Bình, tỉnh Thanh Hóa, Việt Nam"
+  },
+  "phone": "+84 237 3730 333",
+  "email": "maybhad@gmail.com",
+  "hours": {
+   "en": "7:15 am – 4:30 pm",
+   "vi": "7:15 – 16:30"
+  },
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%B4ng+ty+c%E1%BB%95+ph%E1%BA%A7n+may+BHAD+Qu%E1%BA%A3ng+L%C6%B0u",
+  "mapImage": "assets/img/gallery/map.jpg",
+  "logo": "assets/img/brand/logo-white.png",
+  "whatsapp": "",
+  "wechat": ""
+ },
+ "hero": {
+  "title": {
+   "en": "Outerwear and apparel, made with care for global brands",
+   "vi": "Áo khoác và may mặc xuất khẩu, làm tận tâm cho các thương hiệu toàn cầu"
+  },
+  "subtitle": {
+   "en": "A vertically organised garment factory in Thanh Hoa, Vietnam — from pattern and cutting to sewing, finishing, inspection and packing under one roof since 2011.",
+   "vi": "Nhà máy may khép kín tại Thanh Hóa, Việt Nam: từ rập, cắt, may đến hoàn thiện, kiểm hàng và đóng gói dưới một mái nhà từ năm 2011."
+  },
+  "cta": {
+   "en": "Request a quotation",
+   "vi": "Gửi yêu cầu báo giá"
+  },
+  "cta2": {
+   "en": "View our products",
+   "vi": "Xem sản phẩm"
+  },
+  "images": [
+   "assets/img/gallery/sewing-line.jpg",
+   "assets/img/gallery/exterior-main.jpg",
+   "assets/img/gallery/warehouse-2.jpg",
+   "assets/img/gallery/packing.jpg"
+  ]
+ },
+ "stats": [
+  {
+   "value": "2011",
+   "label": {
+    "en": "Established",
+    "vi": "Năm thành lập"
+   }
+  },
+  {
+   "value": "25,000 m²",
+   "label": {
+    "en": "Total site area",
+    "vi": "Tổng diện tích"
+   }
+  },
+  {
+   "value": "540",
+   "label": {
+    "en": "Skilled workers",
+    "vi": "Lao động"
+   }
+  },
+  {
+   "value": "712",
+   "label": {
+    "en": "Machines",
+    "vi": "Máy móc thiết bị"
+   }
+  },
+  {
+   "value": "11",
+   "label": {
+    "en": "Sewing lines",
+    "vi": "Chuyền may"
+   }
+  },
+  {
+   "value": "1.2 – 2M",
+   "label": {
+    "en": "Pieces per year",
+    "vi": "Sản phẩm / năm"
+   }
+  }
+ ],
+ "sections": {
+  "about": {
+   "show": true,
+   "title": {
+    "en": "About BHAD",
+    "vi": "Về BHAD"
+   },
+   "intro": {
+    "en": "A Vietnamese export manufacturer built on discipline, skilled people and long-term partnerships.",
+    "vi": "Doanh nghiệp may xuất khẩu Việt Nam, xây dựng trên kỷ luật, con người lành nghề và hợp tác lâu dài."
+   }
+  },
+  "highlights": {
+   "show": true,
+   "title": {
+    "en": "Why buyers choose BHAD",
+    "vi": "Vì sao khách hàng chọn BHAD"
+   },
+   "intro": {
+    "en": "",
+    "vi": ""
+   }
+  },
+  "leaders": {
+   "show": true,
+   "title": {
+    "en": "Leadership",
+    "vi": "Ban lãnh đạo"
+   },
+   "intro": {
+    "en": "Direct access to the people who run the factory.",
+    "vi": "Liên hệ trực tiếp với những người điều hành nhà máy."
+   }
+  },
+  "capacity": {
+   "show": true,
+   "title": {
+    "en": "Capacity & workforce",
+    "vi": "Năng lực & lao động"
+   },
+   "intro": {
+    "en": "Flexible capacity across woven and knit categories, with dedicated lines for padded outerwear.",
+    "vi": "Năng lực linh hoạt cho cả hàng dệt thoi và dệt kim, có chuyền riêng cho áo phao."
+   }
+  },
+  "markets": {
+   "show": true,
+   "title": {
+    "en": "Markets & brands",
+    "vi": "Thị trường & thương hiệu"
+   },
+   "intro": {
+    "en": "Most of our output ships to the United States, with growing volume for Korea and Europe.",
+    "vi": "Phần lớn sản lượng xuất sang Mỹ, cùng sản lượng tăng dần cho Hàn Quốc và châu Âu."
+   }
+  },
+  "process": {
+   "show": true,
+   "title": {
+    "en": "How we make it",
+    "vi": "Quy trình sản xuất"
+   },
+   "intro": {
+    "en": "Every order moves through the same controlled steps, with QC at each hand-off.",
+    "vi": "Mọi đơn hàng đi qua các bước được kiểm soát, có QC ở từng khâu chuyển giao."
+   }
+  },
+  "facility": {
+   "show": true,
+   "title": {
+    "en": "Inside the factory",
+    "vi": "Bên trong nhà máy"
+   },
+   "intro": {
+    "en": "A tour of our offices, production floor, warehouses and utilities.",
+    "vi": "Tham quan văn phòng, xưởng sản xuất, kho và hệ thống phụ trợ."
+   }
+  },
+  "machines": {
+   "show": true,
+   "title": {
+    "en": "Machinery",
+    "vi": "Máy móc thiết bị"
+   },
+   "intro": {
+    "en": "More than 700 machines imported from Japan, Germany, the U.S. and China.",
+    "vi": "Hơn 700 máy nhập khẩu từ Nhật Bản, Đức, Mỹ và Trung Quốc."
+   }
+  },
+  "products": {
+   "show": true,
+   "title": {
+    "en": "Products",
+    "vi": "Sản phẩm"
+   },
+   "intro": {
+    "en": "Samples of garments produced on our lines. Contact us for full tech-pack development.",
+    "vi": "Một số sản phẩm đã sản xuất tại nhà máy. Liên hệ để phát triển mẫu theo tech-pack."
+   }
+  },
+  "certificates": {
+   "show": true,
+   "title": {
+    "en": "Compliance & certifications",
+    "vi": "Tuân thủ & chứng nhận"
+   },
+   "intro": {
+    "en": "Audited to the social, security and sustainability standards our customers require.",
+    "vi": "Được đánh giá theo các tiêu chuẩn xã hội, an ninh và bền vững mà khách hàng yêu cầu."
+   }
+  },
+  "contact": {
+   "show": true,
+   "title": {
+    "en": "Start a project with us",
+    "vi": "Hợp tác cùng chúng tôi"
+   },
+   "intro": {
+    "en": "Send us your tech pack or a short brief. We will get back to you promptly.",
+    "vi": "Gửi tech-pack hoặc mô tả ngắn, chúng tôi sẽ phản hồi sớm nhất."
+   }
+  }
+ },
+ "about": {
+  "body": {
+   "en": "BHAD Garment Joint Stock Company was founded on 16 June 2011 in Quang Xuong, Thanh Hoa. We manufacture outerwear, padded and down jackets, fleece, knit tops, trousers and women's fashion for brands and importers in the United States, Korea and Europe.\n\nOur site combines a 4,500 m² factory with two warehouses, a CAD room, testing lab, sample room and in-house boiler, compressor and generator, so production keeps moving and every step stays under our own control.",
+   "vi": "Công ty Cổ phần May BHAD được thành lập ngày 16/06/2011 tại Quảng Xương, Thanh Hóa. Chúng tôi sản xuất áo khoác, áo phao và áo lông vũ, hàng nỉ, áo dệt kim, quần và thời trang nữ cho các thương hiệu và nhà nhập khẩu tại Mỹ, Hàn Quốc và châu Âu.\n\nKhuôn viên gồm nhà xưởng 4.500 m², hai kho, phòng CAD, phòng thí nghiệm, phòng mẫu cùng hệ thống lò hơi, máy nén khí và máy phát điện riêng, giúp sản xuất liên tục và mọi khâu đều do chúng tôi kiểm soát."
+  },
+  "image": "assets/img/gallery/exterior-main.jpg",
+  "areas": [
+   {
+    "label": {
+     "en": "Total site area",
+     "vi": "Tổng diện tích"
+    },
+    "value": 25000
+   },
+   {
+    "label": {
+     "en": "Factory",
+     "vi": "Nhà xưởng"
+    },
+    "value": 4500
+   },
+   {
+    "label": {
+     "en": "Warehouse 1",
+     "vi": "Kho 1"
+    },
+    "value": 2500
+   },
+   {
+    "label": {
+     "en": "Warehouse 2",
+     "vi": "Kho 2"
+    },
+    "value": 3000
+   }
+  ],
+  "mission": [
+   {
+    "en": "Turn skill and determination into high-quality products and new value for every customer.",
+    "vi": "Biến tay nghề và ý chí thành sản phẩm chất lượng cao, tạo giá trị mới cho khách hàng."
+   },
+   {
+    "en": "Quality above all, and a reputation built on reliable service.",
+    "vi": "Chất lượng là trên hết, uy tín trong phục vụ khách hàng."
+   },
+   {
+    "en": "Customer satisfaction is the measure of our success.",
+    "vi": "Sự hài lòng của khách hàng là thước đo thành công của doanh nghiệp."
+   }
+  ],
+  "vision": [
+   {
+    "en": "Build a stronger, more efficient company through smart restructuring and responsible use of resources.",
+    "vi": "Xây dựng công ty vững mạnh, hiệu quả hơn trên cơ sở tái cấu trúc và sử dụng hợp lý nguồn lực."
+   },
+   {
+    "en": "Expand production, attract talent and grow with more long-term partners.",
+    "vi": "Mở rộng sản xuất, thu hút lao động và phát triển thêm khách hàng tiềm năng."
+   },
+   {
+    "en": "Create stable jobs and income for our local community.",
+    "vi": "Tạo thêm việc làm, đảm bảo thu nhập cho người lao động địa phương."
+   }
+  ]
+ },
+ "leaders": [
+  {
+   "name": "Nguyen Van Binh",
+   "role": {
+    "en": "President",
+    "vi": "Chủ tịch"
+   },
+   "phone": "+84 986 513 366",
+   "email": "",
+   "photo": "assets/img/people/president.jpg",
+   "show": true
+  },
+  {
+   "name": "Hoang Kim Hai Son",
+   "role": {
+    "en": "Chief Executive Officer",
+    "vi": "Tổng giám đốc"
+   },
+   "phone": "+84 946 003 339",
+   "email": "",
+   "photo": "assets/img/people/ceo.jpg",
+   "show": true
+  }
+ ],
+ "capacity": {
+  "headline": {
+   "en": "1,200,000 – 2,000,000 pcs per year",
+   "vi": "1.200.000 – 2.000.000 sản phẩm / năm"
+  },
+  "unit": {
+   "en": "pcs / year",
+   "vi": "sp / năm"
+  },
+  "items": [
+   {
+    "name": {
+     "en": "T-shirts",
+     "vi": "Áo thun"
+    },
+    "qty": 500000
+   },
+   {
+    "name": {
+     "en": "Fashion garments",
+     "vi": "Hàng thời trang"
+    },
+    "qty": 300000
+   },
+   {
+    "name": {
+     "en": "Fleece jackets",
+     "vi": "Áo nỉ"
+    },
+    "qty": 220000
+   },
+   {
+    "name": {
+     "en": "Other",
+     "vi": "Khác"
+    },
+    "qty": 200000
+   },
+   {
+    "name": {
+     "en": "Pants",
+     "vi": "Quần"
+    },
+    "qty": 180000
+   },
+   {
+    "name": {
+     "en": "Jackets",
+     "vi": "Áo khoác"
+    },
+    "qty": 100000
+   }
+  ],
+  "lines": 11,
+  "linesNote": {
+   "en": "30 – 35 operators and 35 – 40 machines per line",
+   "vi": "30 – 35 công nhân và 35 – 40 máy mỗi chuyền"
+  },
+  "laborTotal": 540,
+  "labor": [
+   {
+    "name": {
+     "en": "Sewing",
+     "vi": "May"
+    },
+    "count": 360
+   },
+   {
+    "name": {
+     "en": "QC & QA",
+     "vi": "QC & QA"
+    },
+    "count": 32
+   },
+   {
+    "name": {
+     "en": "Technical",
+     "vi": "Kỹ thuật"
+    },
+    "count": 30
+   },
+   {
+    "name": {
+     "en": "Cutting",
+     "vi": "Cắt"
+    },
+    "count": 28
+   },
+   {
+    "name": {
+     "en": "Office",
+     "vi": "Văn phòng"
+    },
+    "count": 20
+   },
+   {
+    "name": {
+     "en": "Ironing",
+     "vi": "Là"
+    },
+    "count": 20
+   },
+   {
+    "name": {
+     "en": "Packing",
+     "vi": "Đóng gói"
+    },
+    "count": 20
+   },
+   {
+    "name": {
+     "en": "Warehouse",
+     "vi": "Kho"
+    },
+    "count": 10
+   },
+   {
+    "name": {
+     "en": "Other",
+     "vi": "Khác"
+    },
+    "count": 20
+   }
+  ]
+ },
+ "markets": [
+  {
+   "name": {
+    "en": "United States",
+    "vi": "Mỹ"
+   },
+   "pct": 70
+  },
+  {
+   "name": {
+    "en": "Korea",
+    "vi": "Hàn Quốc"
+   },
+   "pct": 18
+  },
+  {
+   "name": {
+    "en": "Europe",
+    "vi": "Châu Âu"
+   },
+   "pct": 7
+  },
+  {
+   "name": {
+    "en": "Other",
+    "vi": "Khác"
+   },
+   "pct": 5
+  }
+ ],
+ "brands": {
+  "intro": {
+   "en": "Brands we have produced for",
+   "vi": "Các thương hiệu chúng tôi đã sản xuất"
+  },
+  "list": [
+   {
+    "name": "Spyder",
+    "logo": "assets/img/brands/spyder.jpg"
+   },
+   {
+    "name": "The North Face",
+    "logo": "assets/img/brands/tnf.jpg"
+   },
+   {
+    "name": "Levi's",
+    "logo": "assets/img/brands/levis.jpg"
+   },
+   {
+    "name": "GAP",
+    "logo": "assets/img/brands/gap.jpg"
+   },
+   {
+    "name": "Mango",
+    "logo": "assets/img/brands/mango.jpg"
+   },
+   {
+    "name": "Inditex: Zara, Massimo Dutti, Pull&Bear, Bershka, Stradivarius, Oysho",
+    "logo": "assets/img/brands/inditex.jpg"
+   },
+   {
+    "name": "National Geographic",
+    "logo": "assets/img/brands/natgeo.jpg"
+   },
+   {
+    "name": "MNY Marc New York",
+    "logo": "assets/img/brands/mny.jpg"
+   },
+   {
+    "name": "Time and Tru",
+    "logo": "assets/img/brands/timeandtru.jpg"
+   },
+   {
+    "name": "Eclipse",
+    "logo": "assets/img/brands/eclipse.jpg"
+   },
+   {
+    "name": "Fashion Nova",
+    "logo": "assets/img/brands/fashionnova.jpg"
+   },
+   {
+    "name": "Zenana",
+    "logo": "assets/img/brands/zenana.jpg"
+   },
+   {
+    "name": "G-III Apparel Group",
+    "logo": "assets/img/brands/g3.jpg"
+   },
+   {
+    "name": "Montbell",
+    "logo": ""
+   },
+   {
+    "name": "Nautica",
+    "logo": ""
+   }
+  ]
+ },
+ "process": [
+  {
+   "title": {
+    "en": "Pattern & CAD",
+    "vi": "Rập & CAD"
+   },
+   "text": {
+    "en": "Pattern making, grading and marker planning in our CAD room, with sample sewing for approval.",
+    "vi": "Thiết kế rập, nhảy size và giác sơ đồ tại phòng CAD, may mẫu duyệt."
+   },
+   "image": "assets/img/gallery/cad-room.jpg"
+  },
+  {
+   "title": {
+    "en": "Fabric inspection & cutting",
+    "vi": "Kiểm vải & cắt"
+   },
+   "text": {
+    "en": "Fabric is inspected, relaxed and spread, then cut on automatic and manual cutting tables.",
+    "vi": "Vải được kiểm, xả, trải và cắt trên bàn cắt tự động và thủ công."
+   },
+   "image": "assets/img/gallery/cutting-2.jpg"
+  },
+  {
+   "title": {
+    "en": "Sewing",
+    "vi": "May"
+   },
+   "text": {
+    "en": "Eleven sewing lines with programmable and specialty machines, inline and end-line QC.",
+    "vi": "11 chuyền may với máy lập trình và máy chuyên dùng, QC trong chuyền và cuối chuyền."
+   },
+   "image": "assets/img/gallery/sewing-line.jpg"
+  },
+  {
+   "title": {
+    "en": "Ironing & pressing",
+    "vi": "Là & ép"
+   },
+   "text": {
+    "en": "Steam ironing and fusing presses, with automatic down and wadding filling machines for outerwear.",
+    "vi": "Bàn là hơi và máy ép mex, cùng máy nhồi lông vũ/bông tự động cho hàng áo khoác."
+   },
+   "image": "assets/img/gallery/ironing-1.jpg"
+  },
+  {
+   "title": {
+    "en": "Inspection & needle detection",
+    "vi": "Kiểm hàng & dò kim"
+   },
+   "text": {
+    "en": "Final inspection and metal needle detection before every carton is packed.",
+    "vi": "Kiểm hàng cuối và dò kim loại trước khi đóng thùng."
+   },
+   "image": "assets/img/gallery/inspection.jpg"
+  },
+  {
+   "title": {
+    "en": "Packing & shipping",
+    "vi": "Đóng gói & xuất hàng"
+   },
+   "text": {
+    "en": "Folding, polybagging, carton packing and organised finished-goods storage ready for shipment.",
+    "vi": "Gấp, vào túi, đóng thùng và lưu kho thành phẩm sẵn sàng xuất hàng."
+   },
+   "image": "assets/img/gallery/packing.jpg"
+  }
+ ],
+ "galleryCategories": [
+  {
+   "id": "exterior",
+   "name": {
+    "en": "Exterior",
+    "vi": "Ngoại cảnh"
+   }
+  },
+  {
+   "id": "office",
+   "name": {
+    "en": "Offices",
+    "vi": "Văn phòng"
+   }
+  },
+  {
+   "id": "production",
+   "name": {
+    "en": "Production",
+    "vi": "Sản xuất"
+   }
+  },
+  {
+   "id": "finishing",
+   "name": {
+    "en": "Finishing & QC",
+    "vi": "Hoàn thiện & QC"
+   }
+  },
+  {
+   "id": "warehouse",
+   "name": {
+    "en": "Warehouses",
+    "vi": "Kho"
+   }
+  },
+  {
+   "id": "utilities",
+   "name": {
+    "en": "Lab & utilities",
+    "vi": "Lab & phụ trợ"
+   }
+  }
+ ],
+ "gallery": [
+  {
+   "image": "assets/img/gallery/exterior-main.jpg",
+   "category": "exterior",
+   "caption": {
+    "en": "Main gate and factory",
+    "vi": "Cổng chính và nhà xưởng"
+   }
+  },
+  {
+   "image": "assets/img/gallery/exterior-2.jpg",
+   "category": "exterior",
+   "caption": {
+    "en": "Factory buildings",
+    "vi": "Khu nhà xưởng"
+   }
+  },
+  {
+   "image": "assets/img/gallery/exterior-3.jpg",
+   "category": "exterior",
+   "caption": {
+    "en": "Factory grounds",
+    "vi": "Khuôn viên nhà máy"
+   }
+  },
+  {
+   "image": "assets/img/gallery/planning.jpg",
+   "category": "office",
+   "caption": {
+    "en": "Planning department",
+    "vi": "Phòng kế hoạch"
+   }
+  },
+  {
+   "image": "assets/img/gallery/office.jpg",
+   "category": "office",
+   "caption": {
+    "en": "Office",
+    "vi": "Văn phòng"
+   }
+  },
+  {
+   "image": "assets/img/gallery/showroom.jpg",
+   "category": "office",
+   "caption": {
+    "en": "Showroom & meeting room",
+    "vi": "Phòng trưng bày & họp"
+   }
+  },
+  {
+   "image": "assets/img/gallery/cad-room.jpg",
+   "category": "production",
+   "caption": {
+    "en": "CAD room",
+    "vi": "Phòng CAD"
+   }
+  },
+  {
+   "image": "assets/img/gallery/cutting-1.jpg",
+   "category": "production",
+   "caption": {
+    "en": "Cutting section",
+    "vi": "Khu cắt"
+   }
+  },
+  {
+   "image": "assets/img/gallery/cutting-2.jpg",
+   "category": "production",
+   "caption": {
+    "en": "Cutting tables",
+    "vi": "Bàn cắt"
+   }
+  },
+  {
+   "image": "assets/img/gallery/sewing-line.jpg",
+   "category": "production",
+   "caption": {
+    "en": "Sewing lines",
+    "vi": "Chuyền may"
+   }
+  },
+  {
+   "image": "assets/img/gallery/sewing-closeup.jpg",
+   "category": "production",
+   "caption": {
+    "en": "Operator at work",
+    "vi": "Công nhân đứng máy"
+   }
+  },
+  {
+   "image": "assets/img/gallery/ironing-1.jpg",
+   "category": "finishing",
+   "caption": {
+    "en": "Ironing",
+    "vi": "Khu là"
+   }
+  },
+  {
+   "image": "assets/img/gallery/ironing-2.jpg",
+   "category": "finishing",
+   "caption": {
+    "en": "Finished goods area",
+    "vi": "Khu thành phẩm"
+   }
+  },
+  {
+   "image": "assets/img/gallery/inspection.jpg",
+   "category": "finishing",
+   "caption": {
+    "en": "Inspection area",
+    "vi": "Khu kiểm hàng"
+   }
+  },
+  {
+   "image": "assets/img/gallery/inspection-2.jpg",
+   "category": "finishing",
+   "caption": {
+    "en": "Quality inspection",
+    "vi": "Kiểm tra chất lượng"
+   }
+  },
+  {
+   "image": "assets/img/gallery/packing.jpg",
+   "category": "finishing",
+   "caption": {
+    "en": "Packing area",
+    "vi": "Khu đóng gói"
+   }
+  },
+  {
+   "image": "assets/img/gallery/packing-2.jpg",
+   "category": "finishing",
+   "caption": {
+    "en": "Folding and packing",
+    "vi": "Gấp và đóng gói"
+   }
+  },
+  {
+   "image": "assets/img/gallery/warehouse-1.jpg",
+   "category": "warehouse",
+   "caption": {
+    "en": "Fabric warehouse",
+    "vi": "Kho nguyên liệu"
+   }
+  },
+  {
+   "image": "assets/img/gallery/warehouse-2.jpg",
+   "category": "warehouse",
+   "caption": {
+    "en": "Racking system",
+    "vi": "Hệ thống kệ kho"
+   }
+  },
+  {
+   "image": "assets/img/gallery/warehouse-3.jpg",
+   "category": "warehouse",
+   "caption": {
+    "en": "Warehouse overview",
+    "vi": "Toàn cảnh kho"
+   }
+  },
+  {
+   "image": "assets/img/gallery/warehouse-acc.jpg",
+   "category": "warehouse",
+   "caption": {
+    "en": "Accessories warehouse",
+    "vi": "Kho phụ liệu"
+   }
+  },
+  {
+   "image": "assets/img/gallery/warehouse-finished.jpg",
+   "category": "warehouse",
+   "caption": {
+    "en": "Finished goods",
+    "vi": "Kho thành phẩm"
+   }
+  },
+  {
+   "image": "assets/img/gallery/lab.jpg",
+   "category": "utilities",
+   "caption": {
+    "en": "Testing lab",
+    "vi": "Phòng thí nghiệm"
+   }
+  },
+  {
+   "image": "assets/img/gallery/boiler.jpg",
+   "category": "utilities",
+   "caption": {
+    "en": "Boiler",
+    "vi": "Lò hơi"
+   }
+  },
+  {
+   "image": "assets/img/gallery/generator.jpg",
+   "category": "utilities",
+   "caption": {
+    "en": "220 kVA generator",
+    "vi": "Máy phát điện 220 kVA"
+   }
+  },
+  {
+   "image": "assets/img/gallery/fire-pump.jpg",
+   "category": "utilities",
+   "caption": {
+    "en": "Fire pump station",
+    "vi": "Trạm bơm PCCC"
+   }
+  },
+  {
+   "image": "assets/img/gallery/fire-panel.jpg",
+   "category": "utilities",
+   "caption": {
+    "en": "Fire protection control",
+    "vi": "Tủ điều khiển PCCC"
+   }
+  },
+  {
+   "image": "assets/img/gallery/clinic.jpg",
+   "category": "utilities",
+   "caption": {
+    "en": "Clinic room",
+    "vi": "Phòng y tế"
+   }
+  }
+ ],
+ "machines": {
+  "items": [
+   {
+    "name": {
+     "en": "Single needle machine",
+     "vi": "Máy 1 kim"
+    },
+    "qty": 300
+   },
+   {
+    "name": {
+     "en": "4-thread overlock",
+     "vi": "Máy vắt sổ 4 chỉ"
+    },
+    "qty": 100
+   },
+   {
+    "name": {
+     "en": "Kansai & pressed blanching machine",
+     "vi": "Máy Kansai và máy ép"
+    },
+    "qty": 50
+   },
+   {
+    "name": {
+     "en": "5-thread overlock",
+     "vi": "Máy vắt sổ 5 chỉ"
+    },
+    "qty": 40
+   },
+   {
+    "name": {
+     "en": "Double needle machine",
+     "vi": "Máy 2 kim"
+    },
+    "qty": 35
+   },
+   {
+    "name": {
+     "en": "Steam iron",
+     "vi": "Bàn là hơi"
+    },
+    "qty": 30
+   },
+   {
+    "name": {
+     "en": "Large programmable machine",
+     "vi": "Máy lập trình khổ lớn"
+    },
+    "qty": 16
+   },
+   {
+    "name": {
+     "en": "Snap machine",
+     "vi": "Máy dập cúc"
+    },
+    "qty": 15
+   },
+   {
+    "name": {
+     "en": "Bartack machine",
+     "vi": "Máy đính bọ"
+    },
+    "qty": 12
+   },
+   {
+    "name": {
+     "en": "Cutting machine",
+     "vi": "Máy cắt"
+    },
+    "qty": 10
+   },
+   {
+    "name": {
+     "en": "End spreading cutting machine",
+     "vi": "Máy cắt đầu bàn"
+    },
+    "qty": 8
+   },
+   {
+    "name": {
+     "en": "Button hole machine",
+     "vi": "Máy thùa khuyết"
+    },
+    "qty": 6
+   },
+   {
+    "name": {
+     "en": "Buttoning machine",
+     "vi": "Máy đính cúc"
+    },
+    "qty": 6
+   },
+   {
+    "name": {
+     "en": "Small programmable machine",
+     "vi": "Máy lập trình khổ nhỏ"
+    },
+    "qty": 5
+   },
+   {
+    "name": {
+     "en": "Smocking machine",
+     "vi": "Máy chun"
+    },
+    "qty": 4
+   },
+   {
+    "name": {
+     "en": "Key button hole machine",
+     "vi": "Máy thùa khuyết đầu tròn"
+    },
+    "qty": 4
+   },
+   {
+    "name": {
+     "en": "Pressing machine",
+     "vi": "Máy ép"
+    },
+    "qty": 4
+   },
+   {
+    "name": {
+     "en": "Automatic wadding / down filling machine",
+     "vi": "Máy nhồi bông / lông vũ tự động"
+    },
+    "qty": 2
+   },
+   {
+    "name": {
+     "en": "Fabric inspection machine",
+     "vi": "Máy kiểm vải"
+    },
+    "qty": 2
+   },
+   {
+    "name": {
+     "en": "Electric forklift",
+     "vi": "Xe nâng điện"
+    },
+    "qty": 2
+   },
+   {
+    "name": {
+     "en": "CNC cutting, drawing & milling",
+     "vi": "Máy CNC cắt, vẽ, phay"
+    },
+    "qty": 1
+   },
+   {
+    "name": {
+     "en": "Generator",
+     "vi": "Máy phát điện"
+    },
+    "qty": 1
+   },
+   {
+    "name": {
+     "en": "Other machines",
+     "vi": "Máy khác"
+    },
+    "qty": 59
+   }
+  ],
+  "photos": [
+   {
+    "image": "assets/img/gallery/machine-template.jpg",
+    "caption": {
+     "en": "Programmable template sewing",
+     "vi": "Máy may lập trình"
+    }
+   },
+   {
+    "image": "assets/img/gallery/machine-spreader.jpg",
+    "caption": {
+     "en": "Fabric relaxing machine",
+     "vi": "Máy xả vải"
+    }
+   },
+   {
+    "image": "assets/img/gallery/machine-inspection.jpg",
+    "caption": {
+     "en": "Fabric inspection machine",
+     "vi": "Máy kiểm vải"
+    }
+   },
+   {
+    "image": "assets/img/gallery/machine-cutter.jpg",
+    "caption": {
+     "en": "High-speed template cutter",
+     "vi": "Máy cắt rập tốc độ cao"
+    }
+   },
+   {
+    "image": "assets/img/gallery/machine-press.jpg",
+    "caption": {
+     "en": "Hashima fusing press",
+     "vi": "Máy ép Hashima"
+    }
+   },
+   {
+    "image": "assets/img/gallery/machine-needle-detector.jpg",
+    "caption": {
+     "en": "Conveyor needle detector",
+     "vi": "Máy dò kim băng chuyền"
+    }
+   },
+   {
+    "image": "assets/img/gallery/machine-hanil.jpg",
+    "caption": {
+     "en": "Hanil vacuum cleaning machine",
+     "vi": "Máy hút bụi Hanil"
+    }
+   }
+  ]
+ },
+ "productCategories": [
+  {
+   "id": "outerwear",
+   "name": {
+    "en": "Padded & outerwear",
+    "vi": "Áo phao & áo khoác"
+   }
+  },
+  {
+   "id": "fleece",
+   "name": {
+    "en": "Fleece & hoodies",
+    "vi": "Nỉ & hoodie"
+   }
+  },
+  {
+   "id": "shirts",
+   "name": {
+    "en": "Shirts & jackets",
+    "vi": "Sơ mi & jacket"
+   }
+  },
+  {
+   "id": "tees",
+   "name": {
+    "en": "T-shirts",
+    "vi": "Áo thun"
+   }
+  },
+  {
+   "id": "women",
+   "name": {
+    "en": "Women's fashion",
+    "vi": "Thời trang nữ"
+   }
+  },
+  {
+   "id": "bottoms",
+   "name": {
+    "en": "Pants & shorts",
+    "vi": "Quần & quần short"
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": "outer-01",
+   "name": {
+    "en": "Hooded puffer jacket",
+    "vi": "Áo phao có mũ"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "outer-02",
+   "name": {
+    "en": "Kids' hooded puffer",
+    "vi": "Áo phao trẻ em có mũ"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-03",
+   "name": {
+    "en": "Long quilted parka",
+    "vi": "Áo phao dáng dài"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "outer-04",
+   "name": {
+    "en": "Hooded puffer vest",
+    "vi": "Áo gile phao có mũ"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-05",
+   "name": {
+    "en": "Lightweight down jacket",
+    "vi": "Áo lông vũ siêu nhẹ"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "outer-06",
+   "name": {
+    "en": "Long hooded puffer",
+    "vi": "Áo phao dài có mũ"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-07",
+   "name": {
+    "en": "Quilted bomber jacket",
+    "vi": "Áo bomber chần bông"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-07.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-08",
+   "name": {
+    "en": "Quilted car coat",
+    "vi": "Áo khoác chần bông dáng dài"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-08.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-09",
+   "name": {
+    "en": "Packable puffer jacket",
+    "vi": "Áo phao gấp gọn"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-09.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-10",
+   "name": {
+    "en": "Hybrid quilted jacket",
+    "vi": "Áo khoác chần phối"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-10.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "outer-11",
+   "name": {
+    "en": "Cropped quilted jacket",
+    "vi": "Áo chần bông tay lỡ"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-11.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "outer-12",
+   "name": {
+    "en": "Quilted liner jacket",
+    "vi": "Áo lót chần bông"
+   },
+   "category": "outerwear",
+   "image": "assets/img/products/outer-12.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-01",
+   "name": {
+    "en": "Graphic pullover hoodie",
+    "vi": "Hoodie in hình"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "fleece-02",
+   "name": {
+    "en": "Graphic crewneck sweatshirt",
+    "vi": "Áo nỉ cổ tròn in hình"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-03",
+   "name": {
+    "en": "Printed hoodie",
+    "vi": "Hoodie in"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-04",
+   "name": {
+    "en": "Embroidered sweatshirt",
+    "vi": "Áo nỉ thêu"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-05",
+   "name": {
+    "en": "Zip-up hoodie",
+    "vi": "Hoodie khóa kéo"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-06",
+   "name": {
+    "en": "Cropped zip hoodie",
+    "vi": "Hoodie croptop khóa kéo"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "fleece-07",
+   "name": {
+    "en": "Oversized hoodie",
+    "vi": "Hoodie oversize"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-07.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-08",
+   "name": {
+    "en": "Relaxed hoodie",
+    "vi": "Hoodie dáng rộng"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-08.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-09",
+   "name": {
+    "en": "V-neck sweatshirt",
+    "vi": "Áo nỉ cổ tim"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-09.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-10",
+   "name": {
+    "en": "Piped track jacket",
+    "vi": "Áo khoác thể thao viền"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-10.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-11",
+   "name": {
+    "en": "Cropped hoodie",
+    "vi": "Hoodie croptop"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-11.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "fleece-12",
+   "name": {
+    "en": "Half-zip cropped pullover",
+    "vi": "Áo nỉ croptop nửa khóa"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/fleece-12.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-01",
+   "name": {
+    "en": "Plaid flannel overshirt",
+    "vi": "Áo sơ mi flannel kẻ"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "shirts-02",
+   "name": {
+    "en": "Tie-dye hoodie",
+    "vi": "Hoodie loang màu"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/shirts-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-03",
+   "name": {
+    "en": "Tailored long vest",
+    "vi": "Áo gile dáng dài"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "shirts-04",
+   "name": {
+    "en": "Cropped zip jacket",
+    "vi": "Áo khoác lửng khóa kéo"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-05",
+   "name": {
+    "en": "Wool-blend shirt jacket",
+    "vi": "Áo khoác sơ mi dạ"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-06",
+   "name": {
+    "en": "Printed windbreaker",
+    "vi": "Áo gió in"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-07",
+   "name": {
+    "en": "Buffalo check shirt",
+    "vi": "Áo sơ mi caro"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-07.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-08",
+   "name": {
+    "en": "Knit jogger pants",
+    "vi": "Quần jogger dệt kim"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/shirts-08.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-09",
+   "name": {
+    "en": "Sherpa fleece hoodie",
+    "vi": "Hoodie lông cừu"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/shirts-09.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-10",
+   "name": {
+    "en": "Performance full-zip jacket",
+    "vi": "Áo khoác thể thao khóa kéo"
+   },
+   "category": "shirts",
+   "image": "assets/img/products/shirts-10.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-11",
+   "name": {
+    "en": "Colour-block hoodie",
+    "vi": "Hoodie phối màu"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/shirts-11.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "shirts-12",
+   "name": {
+    "en": "Fleece zip hoodie",
+    "vi": "Hoodie nỉ khóa kéo"
+   },
+   "category": "fleece",
+   "image": "assets/img/products/shirts-12.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-01",
+   "name": {
+    "en": "Graphic T-shirt",
+    "vi": "Áo thun in hình"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-02",
+   "name": {
+    "en": "Graphic T-shirt",
+    "vi": "Áo thun in hình"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-03",
+   "name": {
+    "en": "Logo T-shirt",
+    "vi": "Áo thun in logo"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-04",
+   "name": {
+    "en": "Logo T-shirt",
+    "vi": "Áo thun in logo"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-05",
+   "name": {
+    "en": "Graphic T-shirt",
+    "vi": "Áo thun in hình"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-06",
+   "name": {
+    "en": "Heather T-shirt",
+    "vi": "Áo thun melange"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-07",
+   "name": {
+    "en": "Colour-block oversized tee",
+    "vi": "Áo thun oversize phối màu"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-07.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "tees-08",
+   "name": {
+    "en": "Varsity oversized tee",
+    "vi": "Áo thun oversize varsity"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-08.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-09",
+   "name": {
+    "en": "Basic logo tee",
+    "vi": "Áo thun basic in chữ"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-09.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-10",
+   "name": {
+    "en": "Ringer T-shirt",
+    "vi": "Áo thun viền cổ"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-10.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-11",
+   "name": {
+    "en": "Graphic T-shirt",
+    "vi": "Áo thun in hình"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-11.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "tees-12",
+   "name": {
+    "en": "Pocket T-shirt",
+    "vi": "Áo thun túi ngực"
+   },
+   "category": "tees",
+   "image": "assets/img/products/tees-12.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-01",
+   "name": {
+    "en": "Satin blouse",
+    "vi": "Áo sơ mi lụa satin"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "women-02",
+   "name": {
+    "en": "Ribbed knit top",
+    "vi": "Áo dệt kim gân"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-03",
+   "name": {
+    "en": "Soft knit sweater",
+    "vi": "Áo len mỏng"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-04",
+   "name": {
+    "en": "Babydoll tunic",
+    "vi": "Áo babydoll"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-05",
+   "name": {
+    "en": "V-neck blouse",
+    "vi": "Áo kiểu cổ tim"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-06",
+   "name": {
+    "en": "Lightweight hoodie",
+    "vi": "Hoodie mỏng"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-07",
+   "name": {
+    "en": "Long cardigan",
+    "vi": "Áo cardigan dáng dài"
+   },
+   "category": "women",
+   "image": "assets/img/products/women-07.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": true,
+   "show": true
+  },
+  {
+   "id": "women-08",
+   "name": {
+    "en": "Knit trousers",
+    "vi": "Quần dệt kim"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/women-08.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-09",
+   "name": {
+    "en": "Cargo joggers",
+    "vi": "Quần jogger túi hộp"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/women-09.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "women-10",
+   "name": {
+    "en": "Jogger pants",
+    "vi": "Quần jogger"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/women-10.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsL-01",
+   "name": {
+    "en": "Printed sundress",
+    "vi": "Đầm in họa tiết"
+   },
+   "category": "women",
+   "image": "assets/img/products/bottomsL-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsL-02",
+   "name": {
+    "en": "Striped shirt dress",
+    "vi": "Đầm sơ mi kẻ sọc"
+   },
+   "category": "women",
+   "image": "assets/img/products/bottomsL-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsL-03",
+   "name": {
+    "en": "Tailored trousers",
+    "vi": "Quần âu"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsL-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsL-04",
+   "name": {
+    "en": "Pull-on trousers",
+    "vi": "Quần cạp chun"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsL-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsL-05",
+   "name": {
+    "en": "Check pajama pants",
+    "vi": "Quần ngủ kẻ caro"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsL-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsL-06",
+   "name": {
+    "en": "Wide-leg trousers",
+    "vi": "Quần ống rộng"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsL-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsR-01",
+   "name": {
+    "en": "Mesh basketball shorts",
+    "vi": "Quần short bóng rổ"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsR-01.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsR-02",
+   "name": {
+    "en": "Woven boxer shorts",
+    "vi": "Quần đùi mặc nhà"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsR-02.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsR-03",
+   "name": {
+    "en": "Mini skirt",
+    "vi": "Chân váy ngắn"
+   },
+   "category": "women",
+   "image": "assets/img/products/bottomsR-03.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsR-04",
+   "name": {
+    "en": "Woven boxer shorts",
+    "vi": "Quần đùi mặc nhà"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsR-04.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsR-05",
+   "name": {
+    "en": "Linen-look shorts",
+    "vi": "Quần short đũi"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsR-05.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  },
+  {
+   "id": "bottomsR-06",
+   "name": {
+    "en": "Knit shorts",
+    "vi": "Quần short thun"
+   },
+   "category": "bottoms",
+   "image": "assets/img/products/bottomsR-06.jpg",
+   "desc": {
+    "en": "",
+    "vi": ""
+   },
+   "featured": false,
+   "show": true
+  }
+ ],
+ "certificates": [
+  {
+   "name": "WRAP",
+   "level": {
+    "en": "Certified facility",
+    "vi": "Cơ sở được chứng nhận"
+   },
+   "desc": {
+    "en": "Worldwide Responsible Accredited Production — social compliance certificate covering cutting, sewing, ironing, inspection and packing.",
+    "vi": "Chứng nhận tuân thủ xã hội WRAP cho các công đoạn cắt, may, là, kiểm hàng và đóng gói."
+   },
+   "validUntil": "2027-06-08",
+   "show": true,
+   "image": "assets/img/certs/wrap-2026.jpg"
+  },
+  {
+   "name": "SMETA 4-Pillar",
+   "level": {
+    "en": "Sedex ethical trade audit",
+    "vi": "Đánh giá thương mại có đạo đức Sedex"
+   },
+   "desc": {
+    "en": "Full initial audit by BCI Compliance Group on 25–26 Feb 2026, covering labour standards, health & safety, environment and business ethics.",
+    "vi": "Đánh giá đầy đủ lần đầu bởi BCI Compliance Group ngày 25–26/02/2026, gồm tiêu chuẩn lao động, an toàn sức khỏe, môi trường và đạo đức kinh doanh."
+   },
+   "validUntil": "",
+   "image": "",
+   "show": true
+  },
+  {
+   "name": "GRS 4.0",
+   "level": {
+    "en": "Global Recycled Standard",
+    "vi": "Tiêu chuẩn Tái chế Toàn cầu"
+   },
+   "desc": {
+    "en": "Global Recycled Standard scope certificate for men's apparel manufacturing and packing, issued by Eurofins (TE-ID TE-00301020).",
+    "vi": "Chứng nhận phạm vi GRS cho sản xuất và đóng gói hàng may mặc nam, do Eurofins cấp (TE-ID TE-00301020)."
+   },
+   "validUntil": "2027-05-24",
+   "show": true,
+   "image": "assets/img/certs/grs-2026.jpg"
+  },
+  {
+   "name": "Intertek GSV",
+   "level": {
+    "en": "Global Security Verification",
+    "vi": "Xác minh an ninh toàn cầu"
+   },
+   "desc": {
+    "en": "Supply-chain security verification integrating C-TPAT, PIP and AEO requirements, issued by Intertek.",
+    "vi": "Xác minh an ninh chuỗi cung ứng theo yêu cầu C-TPAT, PIP và AEO, do Intertek cấp."
+   },
+   "validUntil": "2027-04-21",
+   "show": true,
+   "image": "assets/img/certs/intertek-gsv-2026.jpg"
+  },
+  {
+   "name": "Higg FSLM",
+   "level": {
+    "en": "Self-assessment completed 2026",
+    "vi": "Hoàn thành tự đánh giá 2026"
+   },
+   "desc": {
+    "en": "Higg Facility Social & Labor Module by Cascale (formerly Sustainable Apparel Coalition), completed 15 Jun 2026.",
+    "vi": "Mô-đun Xã hội & Lao động Higg của Cascale (trước là Sustainable Apparel Coalition), hoàn thành ngày 15/06/2026."
+   },
+   "validUntil": "2027-06-15",
+   "show": true,
+   "image": "assets/img/certs/higg-fslm-2026.jpg"
+  },
+  {
+   "name": "Costco GMP",
+   "level": {
+    "en": "Overall score 97.17%",
+    "vi": "Điểm tổng 97,17%"
+   },
+   "desc": {
+    "en": "Costco Good Manufacturing Practices factory assessment, initial audit on 9–10 Feb 2026.",
+    "vi": "Đánh giá thực hành sản xuất tốt (GMP) của Costco, đánh giá lần đầu ngày 9–10/02/2026."
+   },
+   "validUntil": "",
+   "image": "assets/img/certs/costco-gmp-2026.jpg",
+   "show": true
+  },
+  {
+   "name": "Intertek WCA",
+   "level": {
+    "en": "Achievement Award",
+    "vi": "Achievement Award"
+   },
+   "desc": {
+    "en": "Workplace Conditions Assessment covering labour, wages & hours, health & safety, management system and environment.",
+    "vi": "Đánh giá điều kiện nơi làm việc: lao động, tiền lương và giờ làm, an toàn sức khỏe, hệ thống quản lý, môi trường."
+   },
+   "validUntil": "2025-11-16",
+   "show": false
+  }
+ ],
+ "inquiry": {
+  "enabled": true,
+  "endpoint": ""
+ },
+ "highlights": [
+  {
+   "icon": "jacket",
+   "title": {
+    "en": "Outerwear specialists",
+    "vi": "Chuyên áo khoác & áo phao"
+   },
+   "text": {
+    "en": "Padded, down and quilted jackets are our core, supported by automatic down and wadding filling machines and fusing presses.",
+    "vi": "Áo phao, áo lông vũ và áo chần bông là thế mạnh chính, có máy nhồi lông/bông tự động và máy ép mex."
+   }
+  },
+  {
+   "icon": "process",
+   "title": {
+    "en": "Everything under one roof",
+    "vi": "Khép kín dưới một mái nhà"
+   },
+   "text": {
+    "en": "CAD, cutting, sewing, ironing, inspection, needle detection, lab testing and warehousing are all in-house.",
+    "vi": "CAD, cắt, may, là, kiểm hàng, dò kim, thí nghiệm và kho bãi đều do nhà máy tự thực hiện."
+   }
+  },
+  {
+   "icon": "shield",
+   "title": {
+    "en": "Built for compliance",
+    "vi": "Đáp ứng tiêu chuẩn tuân thủ"
+   },
+   "text": {
+    "en": "Audited under the social-compliance and supply-chain security programmes required by U.S. and European buyers.",
+    "vi": "Đã được đánh giá theo các chương trình tuân thủ xã hội và an ninh chuỗi cung ứng mà khách Mỹ, châu Âu yêu cầu."
+   }
+  },
+  {
+   "icon": "scale",
+   "title": {
+    "en": "Capacity that scales",
+    "vi": "Năng lực linh hoạt"
+   },
+   "text": {
+    "en": "11 sewing lines and 540 skilled workers handle both large programmes and smaller fashion orders.",
+    "vi": "11 chuyền may và 540 lao động lành nghề đáp ứng cả đơn hàng lớn lẫn đơn thời trang số lượng nhỏ."
+   }
+  }
+ ],
+ "quote": {
+  "show": true,
+  "text": {
+   "en": "Quality is above all. Our reputation is built on serving every customer well.",
+   "vi": "Chất lượng là trên hết. Uy tín được xây dựng từ việc phục vụ tốt từng khách hàng."
+  },
+  "author": {
+   "en": "BHAD Garment — our mission",
+   "vi": "BHAD Garment — sứ mệnh của chúng tôi"
+  },
+  "image": "assets/img/gallery/inspection.jpg"
+ }
+}

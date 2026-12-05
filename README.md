@@ -1,153 +1,66 @@
-# BHAD Garment Company Website
+# Website BHAD Garment: hướng dẫn đưa lên GitHub Pages
 
-## Tổng quan
-Trang web giới thiệu công ty BHAD Garment Joint Stock Company - nhà sản xuất may mặc chuyên nghiệp tại Việt Nam.
+Website gồm 2 trang:
+- `index.html`: trang giới thiệu công ty, song ngữ EN/VI.
+- `admin.html`: trang quản trị. Mọi thay đổi được lưu thẳng vào kho GitHub, website tự cập nhật sau khoảng 1–2 phút. Không cần máy chủ, không cần PHP hay cơ sở dữ liệu.
 
-## Tính năng chính
-
-### 🎨 Thiết kế chuyên nghiệp
-- **Giao diện hiện đại**: Sử dụng gradient colors và typography chuyên nghiệp
-- **Responsive Design**: Tự động điều chỉnh trên mọi thiết bị (desktop, tablet, mobile)
-- **Hình ảnh chất lượng cao**: Tích hợp hình ảnh thực tế từ nhà máy và quy trình sản xuất
-- **Animations mượt mà**: Các hiệu ứng hover, scroll và transition
-
-### 📱 Tính năng tương tác
-- **Navigation Menu**: Menu responsive với hamburger menu cho mobile
-- **Smooth Scrolling**: Cuộn mượt mà giữa các sections
-- **Image Gallery**: Click vào hình ảnh để xem ở chế độ fullscreen
-- **Floating Contact**: Nút gọi điện nổi để liên hệ nhanh chóng
-- **Progress Indicator**: Thanh tiến trình cuộn trang
-
-### 🏭 Nội dung chuyên nghiệp
-- **Hero Section**: Giới thiệu tổng quan với background nhà máy hiện đại
-- **Về chúng tôi**: Lịch sử, sứ mệnh và giá trị cốt lõi
-- **Năng lực sản xuất**: Cơ sở hạ tầng, sản lượng và máy móc hiện đại
-- **Bộ máy quản lý**: Organization chart và facility layout với hình ảnh chuyên nghiệp
-- **Danh sách máy móc**: Chi tiết 700+ máy từ China, Japan, Germany, USA với showcase
-- **Sản phẩm & Khách hàng**: Danh mục sản phẩm và các thương hiệu đối tác
-- **Chứng nhận**: Các chứng nhận quốc tế (WRAP, Intertek, SAC, ITS-GRS)
-- **Nhân lực**: Chi tiết về đội ngũ 540 nhân viên chuyên nghiệp
-- **Liên hệ**: Thông tin liên hệ đầy đủ (3 số điện thoại)
-
-### 🔧 Tính năng kỹ thuật
-- **HTML5 Semantic**: Cấu trúc HTML5 chuẩn
-- **CSS3 Modern**: Sử dụng Flexbox, Grid, và các thuộc tính CSS3 mới
-- **Vanilla JavaScript**: Không sử dụng thư viện ngoài, tối ưu hiệu suất
-- **Font Awesome Icons**: Icon library chuyên nghiệp
-- **Google Fonts**: Font Inter cho typography hiện đại
-- **Multi-language**: Hệ thống đa ngôn ngữ (English/Vietnamese) với localStorage
-- **Company Profile**: PDF Profile viewer với thông tin đầy đủ về công ty
-
-## Cấu trúc file
-
-```
-/workspace/
-├── index.html          # Trang chủ chính
-├── styles.css          # File CSS chính với responsive design
-├── script.js           # File JavaScript với các tính năng tương tác
-├── i18n.js             # Hệ thống đa ngôn ngữ (English/Vietnamese)
-├── *.jpg               # Hình ảnh chuyên nghiệp
-└── README.md          # File hướng dẫn này
-```
-
-## Hình ảnh được sử dụng
-
-### 🏢 Hình ảnh cơ sở hạ tầng - **THỰC TẾ BHAD**
-- `bhad-logo.png` - Logo chính thức BHAD Garment
-- `bhad-factory-entrance.png` - Cổng vào nhà máy BHAD
-- `bhad-factory-floor-qc.jpg` - Tầng kiểm soát chất lượng thực tế
-- `bhad-showroom-meeting.jpg` - Showroom và phòng họp BHAD
-- `bhad-production-floor-1.jpg` - Dây chuyền sản xuất thực tế
-- `bhad-production-floor-2.jpg` - Khu vực gấp và kiểm tra sản phẩm
-- `bhad-production-floor-3.jpg` - Kho hàng với bảng thông tin vải
-- `bhad-office-compliance.jpg` - Phòng tuân thủ và kiểm soát chất lượng
-
-### 👥 Hình ảnh nhân lực - **THỰC TẾ BHAD**
-- `bhad-sample-product.jpg` - Sản xuất áo khoác puffer thực tế
-- `professional_garment_quality_control_worker.jpg` - Team showcase
-- `garment_manufacturing_quality_control_worker_color_matching.jpg` - Certificates background
-
-### 🏭 Hình ảnh quy trình - **STOCK CHẤT LƯỢNG CAO**
-- Các hình ảnh thể hiện quy trình sản xuất, kiểm tra chất lượng và quản lý kho bãi
-- Máy móc JUKI, CNC cutting machines, warehouse systems
-
-## Thông tin công ty
-
-### 📊 Thống kê chính
-- **Sản lượng**: 1.200.000 - 2.000.000 sản phẩm/năm
-- **Nhân viên**: 540 người
-- **Diện tích**: 25.000 m²
-- **Năm thành lập**: 2011
-- **Dây chuyền**: 10 đường chuyền sản xuất
-
-### 🏆 Chứng nhận
-- **WRAP Gold**: Chứng nhận vàng về trách nhiệm xã hội
-- **Intertek WCA**: Đánh giá điều kiện làm việc 95.88%
-- **SAC Higg**: Chứng nhận từ Sustainable Apparel Coalition
-- **ITS-GRS**: Global Recycled Standard 4.0
-
-### 🤝 Khách hàng chính
-THE NORTH FACE, MANGO, SPYDER, BERSHKA, FASHION NOVA, NATIONAL GEOGRAPHIC, MARC NEW YORK, ECLIPSE
-
-## Sử dụng
-
-### 🚀 Triển khai
-1. Tải về toàn bộ file trong thư mục `/workspace`
-2. Upload lên web hosting hoặc mở trực tiếp file `index.html`
-3. Đảm bảo tất cả hình ảnh ở cùng thư mục với index.html
-
-### 📱 Responsive Testing
-- **Desktop**: Hiển thị đầy đủ layout với grid system
-- **Tablet**: Tự động điều chỉnh columns và spacing
-- **Mobile**: Hamburger menu, stack layout, touch-friendly
-
-### 🎯 SEO Optimization
-- Meta tags được cấu hình cho search engines
-- Alt text cho tất cả hình ảnh
-- Structured HTML cho better crawling
-- Fast loading với optimized assets
-
-## Hỗ trợ kỹ thuật
-
-### 💻 Browser Compatibility
-- Chrome 80+
-- Firefox 75+
-- Safari 13+
-- Edge 80+
-
-### ⚡ Performance
-- Optimized images với proper compression
-- Efficient CSS và JavaScript
-- Lazy loading cho images
-- Minification ready
-
-## Tùy chỉnh
-
-### 🎨 Thay đổi màu sắc
-Chỉnh sửa các CSS variables trong `styles.css`:
-```css
-:root {
-    --primary-color: #667eea;
-    --secondary-color: #764ba2;
-    --accent-color: #2563eb;
-}
-```
-
-### 📝 Cập nhật nội dung
-- Chỉnh sửa thông tin trong `index.html`
-- Thay thế hình ảnh trực tiếp trong thư mục
-- Cập nhật thông tin liên hệ
-
-### 🔧 Thêm tính năng
-- Contact form với backend integration
-- Multi-language support
-- Blog section
-- Product catalog
-
-## Liên hệ
-- **Email**: maybhad@gmail.com
-- **Phone**: (+84) 2373.730.333
-- **Address**: Hien Tay Hamlet, Quang Luu Commune, Quang Xuong District, Thanh Hoa Province, Vietnam
+Toàn bộ nội dung nằm trong `data/content.json`. Ảnh nằm trong `assets/img/`, ảnh tải lên sau này nằm trong `uploads/`.
 
 ---
-**Created by MiniMax Agent** - Professional website development for BHAD Garment Company
+
+## Bước 1. Tạo kho (repository) trên GitHub
+1. Đăng nhập github.com bằng tài khoản công ty (đăng ký bằng maybhad@gmail.com).
+2. Bấm **New repository**.
+   - **Repository name**: nên đặt đúng `TÊN-TÀI-KHOẢN.github.io`. Ví dụ tài khoản là `maybhad` thì đặt `maybhad.github.io`. Khi đó website có địa chỉ gọn là `https://maybhad.github.io`.
+   - Chọn **Public**. GitHub Pages miễn phí yêu cầu kho công khai. Nội dung website vốn công khai nên không sao.
+   - Bấm **Create repository**.
+
+## Bước 2. Tải mã nguồn lên
+Giải nén `bhad-website.zip` trên máy tính.
+
+**Cách A, dùng trình duyệt:** trong kho vừa tạo, bấm **uploading an existing file** (hoặc **Add file → Upload files**). Kéo **nội dung bên trong** thư mục đã giải nén vào, không kéo cả thư mục cha. Mỗi lần GitHub chỉ nhận tối đa 100 file, nên chia làm 2 lần:
+- Lần 1: `index.html`, `admin.html`, `README.md`, thư mục `data`, và trong `assets` kéo các thư mục `css`, `js`, `img/brand`, `img/people`, `img/gallery`. Bấm **Commit changes**.
+- Lần 2: thư mục `assets/img/products`. Bấm **Commit changes**.
+
+Kéo thư mục vào trình duyệt Chrome/Edge sẽ giữ nguyên cấu trúc thư mục. Sau khi tải lên, kiểm tra trong kho có đường dẫn `assets/img/products/outer-01.jpg`.
+
+**Cách B, dùng GitHub Desktop (dễ hơn khi có nhiều file):** cài GitHub Desktop, chọn **Clone** kho về máy, chép toàn bộ file vào thư mục đó, rồi bấm **Commit** và **Push**.
+
+## Bước 3. Bật GitHub Pages
+Vào kho → **Settings → Pages**. Ở mục **Source** chọn **Deploy from a branch**, Branch chọn **main** và thư mục **/(root)**, rồi bấm **Save**.
+Sau 1–2 phút, website chạy tại `https://maybhad.github.io`. Nếu kho đặt tên khác thì địa chỉ là `https://maybhad.github.io/TÊN-KHO/`.
+
+## Bước 4. Tạo "chìa khóa" (token) cho trang quản trị
+1. Bấm ảnh đại diện ở góc phải → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Token name: `BHAD website admin`. Expiration: chọn tối đa (1 năm). Hết hạn thì tạo token mới.
+3. **Repository access**: chọn **Only select repositories**, rồi chọn đúng kho website.
+4. **Permissions → Repository permissions → Contents**: chọn **Read and write**.
+5. Bấm **Generate token** và sao chép token (dạng `github_pat_...`). GitHub chỉ hiện token **một lần**.
+
+## Bước 5. Dùng trang quản trị
+Mở `https://maybhad.github.io/admin.html`, điền tài khoản, tên kho, nhánh `main` và token, rồi bấm **Kết nối**.
+Token chỉ lưu trong trình duyệt của máy đó, nên mỗi máy chỉ cần nhập một lần. Không gửi token cho người khác. Nếu lộ token, vào GitHub xoá token đó và tạo token mới.
+
+- Chọn mục ở menu trái, sửa nội dung, rồi bấm **Lưu thay đổi** (hoặc Ctrl+S). Website cập nhật sau 1–2 phút. Tải lại trang bằng Ctrl+F5 nếu chưa thấy thay đổi.
+- Mỗi chữ có 2 ô: EN (tiếng Anh, buyer xem mặc định) và VI (tiếng Việt).
+- **Tải ảnh lên**: ảnh được tự thu nhỏ còn khoảng 1800px trước khi lưu vào thư mục `uploads/` trên GitHub. Ảnh sản phẩm đẹp nhất là ảnh vuông, nền trắng.
+- **Sản phẩm**: bấm "+ Thêm" để thêm, ⧉ để nhân bản, ✕ để xoá, ↑↓ để đổi thứ tự. Tick "Nổi bật" để đưa sản phẩm lên đầu, bỏ tick "Hiển thị" để ẩn tạm.
+- **Lịch sử thay đổi** (mục Cài đặt): mỗi lần lưu là một phiên bản trên GitHub, có thể mở lại bản cũ bất kỳ lúc nào.
+
+## Biểu mẫu "Gửi yêu cầu" của khách
+GitHub Pages không tự gửi email được. Mặc định, khi khách bấm gửi, máy khách sẽ mở email soạn sẵn gửi tới email công ty.
+Muốn nhận yêu cầu tự động, bạn tạo tài khoản miễn phí tại **formspree.io**, tạo form, rồi dán link dạng `https://formspree.io/f/xxxxxxx` vào trang quản trị ở mục **Biểu mẫu liên hệ**.
+
+## Tên miền riêng (tuỳ chọn)
+Nếu mua tên miền (ví dụ bhadgarment.com), vào **Settings → Pages → Custom domain** để nhập tên miền, rồi tạo bản ghi DNS theo hướng dẫn của GitHub. Sau đó tick **Enforce HTTPS**.
+
+## Xem thử trên máy tính
+Mở terminal trong thư mục này, chạy `python -m http.server 8000`, rồi vào http://localhost:8000. Trên máy tính, trang quản trị có nút "Dùng thử không cần GitHub (demo)".
+
+---
+
+## Các điểm cần BHAD xác nhận (đang hiển thị theo profile)
+- **Công suất**: các dòng sản phẩm đang ghi là **sp/năm**, vì tổng 1,5 triệu khớp với 1,2–2 triệu/năm. Profile gốc ghi "Pcs/Month".
+- **Số chuyền may**: đang để **11** (theo sơ đồ tổ chức và mặt bằng). Trang Capacity của profile ghi 10.
+- **Chứng nhận**: website đang hiện WRAP, SMETA 4-Pillar, GRS 4.0, Intertek GSV, Higg FSLM và bảng điểm Costco GMP. Intertek WCA đã hết hạn nên đang ẩn, khi có giấy mới thì bật lại trong mục "Chứng nhận".
+- **Chú thích ảnh máy móc**: kiểm tra lại tên từng máy trong mục "Máy móc thiết bị → Ảnh máy móc".
