@@ -8,7 +8,7 @@ const UI = {
     sending:'Sending…',sent:'Thank you. Your inquiry has been sent and our team will contact you soon.',
     fail:'We could not send the form from this page. Please email us directly at ',required:'Please fill in your name, a valid email and a message.',
     address:'Address',phone:'Phone',email:'Email',hours:'Working hours',founded:'Founded',kicker:'Since {y} · Thanh Hoa, Vietnam',
-    validUntil:'Valid until',other:'Other',explore:'Explore',backTop:'Back to top ↑',view:'View',featured:'Featured',mailOpened:'Your email app has opened with the inquiry. Please press Send there. If nothing opened, email us at ',call:'Call',m2:'m²',noItems:'No items in this category yet.',rights:'All rights reserved.'},
+    validUntil:'Valid until',other:'Other',explore:'Explore',backTop:'Back to top ↑',view:'View',featured:'Featured',failDirect:'Sorry, your inquiry could not be sent right now. Please try again in a moment or email us directly at ',mailOpened:'Your email app has opened with the inquiry. Please press Send there. If nothing opened, email us at ',call:'Call',m2:'m²',noItems:'No items in this category yet.',rights:'All rights reserved.'},
   vi:{nav:{about:'Giới thiệu',capacity:'Năng lực',markets:'Thị trường',process:'Quy trình',facility:'Nhà xưởng',machines:'Máy móc',products:'Sản phẩm',certificates:'Chứng nhận',contact:'Liên hệ'},
     contactUs:'Liên hệ',mission:'Sứ mệnh',vision:'Tầm nhìn',annualCapacity:'Công suất hằng năm',workforce:'Lao động',people:'người',lines:'chuyền may',
     machine:'Thiết bị',qty:'SL',total:'Tổng cộng',showMore:'Xem thêm',showLess:'Thu gọn',all:'Tất cả',openMap:'Mở Google Maps',
@@ -16,7 +16,7 @@ const UI = {
     sending:'Đang gửi…',sent:'Cảm ơn bạn. Yêu cầu đã được gửi, chúng tôi sẽ liên hệ sớm.',
     fail:'Không gửi được biểu mẫu từ trang này. Vui lòng email trực tiếp cho chúng tôi: ',required:'Vui lòng nhập họ tên, email hợp lệ và nội dung.',
     address:'Địa chỉ',phone:'Điện thoại',email:'Email',hours:'Giờ làm việc',founded:'Thành lập',kicker:'Từ năm {y} · Thanh Hóa, Việt Nam',
-    validUntil:'Hiệu lực đến',other:'Khác',explore:'Khám phá',backTop:'Lên đầu trang ↑',view:'Xem',featured:'Nổi bật',mailOpened:'Ứng dụng email đã mở với nội dung yêu cầu, vui lòng bấm Gửi. Nếu không thấy, hãy email cho chúng tôi: ',call:'Gọi',m2:'m²',noItems:'Chưa có sản phẩm trong nhóm này.',rights:'Bảo lưu mọi quyền.'}
+    validUntil:'Hiệu lực đến',other:'Khác',explore:'Khám phá',backTop:'Lên đầu trang ↑',view:'Xem',featured:'Nổi bật',failDirect:'Xin lỗi, chưa gửi được yêu cầu. Vui lòng thử lại sau ít phút hoặc email trực tiếp cho chúng tôi: ',mailOpened:'Ứng dụng email đã mở với nội dung yêu cầu, vui lòng bấm Gửi. Nếu không thấy, hãy email cho chúng tôi: ',call:'Gọi',m2:'m²',noItems:'Chưa có sản phẩm trong nhóm này.',rights:'Bảo lưu mọi quyền.'}
 };
 const NAV = ['about','capacity','markets','process','facility','machines','products','certificates','contact'];
 const MK_COLORS = ['#1446c4','#8fd0ff','#07142e','#b9c3d6','#5b7fe0','#2f3b57'];
@@ -291,12 +291,19 @@ async function submit(e){
   const text = `${data.message}\n\n${data.name}\n${data.company||''}\n${data.email}\n${data.country||''}\n${data.product||''} ${data.qty||''}`;
   if (ep) {
     note.textContent = u('sending');
+    const btn = f.querySelector('[type=submit]'); btn.disabled = true;
     try {
-      const r = await fetch(ep, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify({...data, _subject:'Website inquiry: ' + data.name, _replyto:data.email, _template:'table', _captcha:'false'})});
+      const r = await fetch(ep, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify({name:data.name, company:data.company, email:data.email, country:data.country, product:data.product, quantity:data.qty, message:data.message, _subject:'Website inquiry: ' + data.name + (data.company ? ' – ' + data.company : ''), _replyto:data.email, _template:'table', _captcha:'false', _honey:data.website||''})});
       const j = await r.json().catch(() => ({}));
-      if (!r.ok || j.success === false || j.success === 'false') throw new Error(j.message || r.status);
-      note.textContent = u('sent'); note.classList.add('ok'); f.reset(); return;
-    } catch(err) { /* fall through to email */ }
+      if (!r.ok || j.success === false || j.success === 'false') throw new Error(j.message || ('HTTP ' + r.status));
+      note.textContent = u('sent'); note.classList.add('ok'); f.reset();
+    } catch(err) {
+      console.error('Inquiry failed:', err);
+      note.innerHTML = `${esc(u('failDirect'))}<a href="mailto:${esc(em)}">${esc(em)}</a><br><small>${esc(err.message)}</small>`;
+      note.classList.add('err');
+    }
+    btn.disabled = false;
+    return;
   }
   const href = `mailto:${em}?subject=${encodeURIComponent('Inquiry from ' + data.name + (data.company ? ' – ' + data.company : ''))}&body=${encodeURIComponent(text)}`;
   location.href = href;
