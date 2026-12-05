@@ -23,7 +23,7 @@ const SECTIONS = [
       {k:'company.name', t:'text', l:'Tên công ty (tiếng Anh)'}, {k:'company.nameVi', t:'text', l:'Tên công ty (tiếng Việt)'},
       {k:'company.short', t:'text', l:'Tên ngắn'}, {k:'company.founded', t:'date', l:'Ngày thành lập'},
       {k:'company.address', t:'i18n', l:'Địa chỉ', full:true},
-      {k:'company.phone', t:'text', l:'Điện thoại công ty'}, {k:'company.email', t:'text', l:'Email'},
+      {k:'company.phone', t:'text', l:'Điện thoại công ty'}, {k:'company.hotline', t:'text', l:'Hotline di động'}, {k:'company.hotlineLabel', t:'i18n', l:'Ghi chú hotline'}, {k:'company.email', t:'text', l:'Email'},
       {k:'company.hours', t:'i18n', l:'Giờ làm việc', full:true},
       {k:'company.whatsapp', t:'text', l:'WhatsApp (để trống nếu không dùng)'}, {k:'company.wechat', t:'text', l:'WeChat ID'},
       {k:'company.mapUrl', t:'text', l:'Link Google Maps', full:true}, {k:'company.mapImage', t:'image', l:'Ảnh bản đồ', full:true}]},

@@ -213,7 +213,7 @@ function certs(){
 function contact(){
   const co = C.company || {};
   const rows = [[u('address'), esc(t(co.address))],
-    [u('phone'), [co.phone, ...(C.leaders||[]).filter(l=>l.show!==false && l.phone).map(l => l.phone)].filter(Boolean).map(p => `<a href="${esc(telHref(p))}">${esc(p)}</a>`).join('<br>')],
+    [u('phone'), [co.phone, co.hotline && {p:co.hotline, l:t(co.hotlineLabel)}, ...(C.leaders||[]).filter(l=>l.show!==false && l.phone).map(l => l.phone)].filter(Boolean).map(x => { const p = x.p || x; return `<a href="${esc(telHref(p))}">${esc(p)}</a>` + (x.l ? ` <small>· ${esc(x.l)}</small>` : ''); }).join('<br>')],
     [u('email'), co.email ? `<a href="mailto:${esc(co.email)}">${esc(co.email)}</a>` : ''],
     [u('hours'), esc(t(co.hours))],
     ['WhatsApp', co.whatsapp ? `<a href="https://wa.me/${esc(String(co.whatsapp).replace(/\D/g,''))}" target="_blank" rel="noopener">${esc(co.whatsapp)}</a>` : ''],
@@ -259,7 +259,7 @@ function quote(){
 function footer(){
   const co = C.company || {};
   $('#footNav').innerHTML = NAV.filter(k => C.sections?.[k]?.show !== false).map(k => `<a href="#${k}">${esc(u('nav')[k])}</a>`).join('');
-  $('#footCt').innerHTML = [co.phone && `<a href="${esc(telHref(co.phone))}">${esc(co.phone)}</a>`, co.email && `<a href="mailto:${esc(co.email)}">${esc(co.email)}</a>`, t(co.hours) && `<span>${esc(t(co.hours))}</span>`].filter(Boolean).join('');
+  $('#footCt').innerHTML = [co.phone && `<a href="${esc(telHref(co.phone))}">${esc(co.phone)}</a>`, co.hotline && `<a href="${esc(telHref(co.hotline))}">${esc(co.hotline)}${t(co.hotlineLabel) ? ' · ' + esc(t(co.hotlineLabel)) : ''}</a>`, co.email && `<a href="mailto:${esc(co.email)}">${esc(co.email)}</a>`, t(co.hours) && `<span>${esc(t(co.hours))}</span>`].filter(Boolean).join('');
   const wa = String(co.whatsapp||'').replace(/\D/g,'');
   $('#fab').innerHTML = (wa ? `<a class="wa" href="https://wa.me/${wa}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg></a>` : '')
     + (co.phone ? `<a href="${esc(telHref(co.phone))}" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>` : '')
