@@ -27,6 +27,10 @@ const SECTIONS = [
       {k:'company.hours', t:'i18n', l:'Giờ làm việc', full:true},
       {k:'company.whatsapp', t:'text', l:'WhatsApp (để trống nếu không dùng)'}, {k:'company.wechat', t:'text', l:'WeChat ID'},
       {k:'company.mapUrl', t:'text', l:'Link Google Maps', full:true}, {k:'company.mapImage', t:'image', l:'Ảnh bản đồ', full:true}]},
+    {title:'Hồ sơ năng lực (PDF)', hint:'File PDF khách tải về khi bấm nút cạnh nút Liên hệ trên đầu trang (và ở chân trang). Khi có bản mới: bấm "Tải PDF lên" chọn file mới, rồi bấm "Lưu thay đổi". Nên giữ file dưới 40 MB.', fields:[
+      {k:'profile.show', t:'bool', l:'Hiện nút tải hồ sơ'}, {k:'profile.updated', t:'date', l:'Ngày cập nhật'},
+      {k:'profile.label', t:'i18n', l:'Chữ trên nút', full:true},
+      {k:'profile.file', t:'file', l:'File PDF hiện tại', full:true}, {k:'profile.fileName', t:'text', l:'Tên file khi khách tải về', full:true}]},
     {title:'SEO & ngôn ngữ', hint:'Tiêu đề hiển thị trên tab trình duyệt và Google.', fields:[
       {k:'meta.siteTitle', t:'text', l:'Tiêu đề website', full:true}, {k:'meta.description', t:'textarea', l:'Mô tả ngắn', full:true},
       {k:'meta.defaultLang', t:'select', l:'Ngôn ngữ mặc định', opts:()=>[['en','English'],['vi','Tiếng Việt']]}]}]},
@@ -128,6 +132,16 @@ function resizeToDataUrl(file, max=1800){
     im.onerror = () => rej(new Error('Không đọc được ảnh')); im.src = url;
   });
 }
+async function uploadPdf(file){
+  if (!/\.pdf$/i.test(file.name) && file.type !== 'application/pdf') throw new Error('Chỉ nhận file PDF');
+  if (file.size > 40 * 1024 * 1024) throw new Error('File PDF quá lớn (tối đa 40 MB). Hãy nén file trước khi tải lên.');
+  if (MODE !== 'github') { const u = URL.createObjectURL(file); PREVIEW[u] = u; return u; }
+  const dataUrl = await readFileAsDataUrl(file);
+  const d = new Date(), stamp = `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+  const path = `assets/files/BHAD-Profile-${stamp}-${Math.random().toString(36).slice(2,6)}.pdf`;
+  await ghPutFile(path, dataUrl.split(',')[1], 'Tải hồ sơ PDF: ' + path);
+  return path;
+}
 async function uploadImage(file){
   if (file.size > 15 * 1024 * 1024) throw new Error('file_too_large');
   const keepPng = file.type === 'image/png' && file.size < 1.5e6;     // logos / transparent images stay PNG
@@ -156,6 +170,8 @@ function fieldHTML(f, val, id){
     case 'i18n': case 'i18n-area': { const v = val || {}; const tag = f.t === 'i18n' ? (lg => `<input data-id="${id}" data-lg="${lg}" value="${esc(v[lg])}" placeholder="${lg==='en'?'English':'Tiếng Việt'}">`) : (lg => `<textarea data-id="${id}" data-lg="${lg}" rows="${f.rows||3}" placeholder="${lg==='en'?'English':'Tiếng Việt'}">${esc(v[lg])}</textarea>`);
       return `<div class="${cls}">${lab}<div class="i18n"><div>${tag('en')}<em>EN</em></div><div>${tag('vi')}<em>VI</em></div></div></div>`; }
     case 'image': return `<div class="${cls}">${lab}<div class="img-f"><div class="pv" data-pv="${id}" style="background-image:url('${esc(prev(val))}')"></div><div><div class="row"><input data-id="${id}" value="${esc(String(val||'').startsWith('data:')?'(ảnh đã tải lên)':val)}" ${String(val||'').startsWith('data:')?'readonly':''} placeholder="Đường dẫn ảnh"><label class="b">Tải ảnh lên<input type="file" accept="image/*" data-up="${id}" hidden></label></div></div></div></div>`;
+    case 'file': { const v = String(val||''), shown = v.startsWith('blob:') ? '(file mới, chỉ xem thử ở chế độ demo)' : v;
+      return `<div class="${cls}">${lab}<div class="row" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input data-id="${id}" value="${esc(shown)}" ${v.startsWith('blob:')?'readonly':''} placeholder="Đường dẫn file PDF" style="flex:1;min-width:220px">${v?`<a class="b" data-fl="${id}" href="${esc(v)}" target="_blank" rel="noopener">Xem file ↗</a>`:''}<label class="b b-pri">Tải PDF lên<input type="file" accept="application/pdf,.pdf" data-upf="${id}" hidden></label></div></div>`; }
     case 'list': return listHTML(f, val || [], id);
   }
   return '';
@@ -239,6 +255,15 @@ document.addEventListener('change', async e => {
       const det = el.closest('details.it'); if (det) { const L = REG[det.dataset.list]; if (L.f.img) det.querySelector(':scope > summary .th').style.backgroundImage = `url('${prev(p)}')`; }
       toast(MODE === 'github' ? 'Đã tải ảnh lên GitHub. Nhớ bấm "Lưu thay đổi".' : 'Đã thêm ảnh. Nhớ bấm "Lưu thay đổi".'); }
     catch(err) { toast('Lỗi tải ảnh: ' + errMsg(err), true); }
+    el.value = ''; return;
+  }
+  if (el.dataset.upf) {
+    const file = el.files[0]; if (!file) return; const id = el.dataset.upf, {path} = REG[id];
+    try { toast(`Đang tải PDF lên (${(file.size/1048576).toFixed(1)} MB)…`); const p = await uploadPdf(file); setA(path, p);
+      const base = path.slice(0, -1); try { setA([...base, 'updated'], new Date().toISOString().slice(0,10)); } catch(_) {}
+      markDirty(); renderSection();
+      toast(MODE === 'github' ? 'Đã tải PDF lên GitHub. Bấm "Lưu thay đổi" để nút tải dùng file mới.' : 'Chế độ demo: file chỉ xem thử, không lưu được. Kết nối GitHub để thay file thật.'); }
+    catch(err) { toast('Lỗi tải PDF: ' + errMsg(err), true); }
     el.value = ''; return;
   }
   if (el.dataset.lc) { REG[el.dataset.lc].f._state.cat = el.value; renderSection(); }

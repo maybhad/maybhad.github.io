@@ -39,22 +39,26 @@ button{font:inherit;cursor:pointer}
 .btn-light:hover{background:var(--sky);color:var(--night)}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
 .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-pdf svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top.solid .btn-pdf{color:var(--blue);border-color:var(--blue)}
+.top.solid .btn-pdf:hover{background:var(--blue);color:#fff}
+@media (max-width:1499px){.btn-pdf{padding:0 12px}.btn-pdf span{display:none}}
 .btn-line{background:transparent;color:var(--blue);border-color:var(--blue)}
 .btn-line:hover{background:var(--blue);color:#fff}
 
 /* header */
 .top{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,box-shadow .25s}
-.top-in{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:12px max(4vw,16px)}
+.top-in{max-width:1480px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:12px max(4vw,16px)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;flex:none}
 .brand img{height:40px;width:auto}
 .brand .logo-b{display:none}
 .brand-t{display:flex;flex-direction:column;line-height:1}
 .brand-t b{font:600 24px/1 var(--serif);letter-spacing:.08em}
 .brand-t small{font-size:11px;opacity:.8;margin-top:3px}
-.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;padding:8px 10px;border-radius:8px;opacity:.9}
+.nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;padding:8px 9px;white-space:nowrap;border-radius:8px;opacity:.9}
 .nav a:hover{opacity:1;background:rgba(255,255,255,.12)}
-.top-r{display:flex;align-items:center;gap:12px;flex:none}
+.top-r{display:flex;align-items:center;gap:12px;flex:none;margin-left:auto}
 .lang{display:flex;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:2px}
 .lang button{background:none;border:0;color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;min-width:38px}
 .lang button.on{background:#fff;color:var(--night)}
@@ -254,11 +258,13 @@ html[lang=vi] .step div::before{content:"Bước " counter(s)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 
 /* responsive */
-@media (max-width:1100px){
+@media (max-width:1280px){
   .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:10px max(4vw,16px) 18px;box-shadow:0 20px 30px -20px rgba(7,20,46,.4)}
   .nav.open{display:flex}
   .nav a{color:var(--ink)!important;padding:12px 8px;border-bottom:1px solid var(--line);border-radius:0}
   .burger{display:flex}
+}
+@media (max-width:1100px){
   .label-in{grid-template-columns:repeat(3,minmax(0,1fr))}
   .stat:nth-child(4)::before{display:none}
   .stat:nth-child(n+4){border-top:1px solid var(--line)}
@@ -267,6 +273,8 @@ html[lang=vi] .step div::before{content:"Bước " counter(s)}
 }
 @media (max-width:760px){
   .top-r .btn-sm{display:none}
+  .top-r .btn-pdf:not([hidden]){display:inline-flex;min-height:36px;padding:0 12px}
+  .top-r .btn-pdf span{display:none}
   .brand-t small{display:none}
   .about,.cap,.mk,.mc,.ct,.mv{grid-template-columns:minmax(0,1fr)}
   .about-f{order:-1}

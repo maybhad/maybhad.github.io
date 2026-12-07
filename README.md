@@ -64,3 +64,9 @@ Mở terminal trong thư mục này, chạy `python -m http.server 8000`, rồi 
 - **Số chuyền may**: đang để **11** (theo sơ đồ tổ chức và mặt bằng). Trang Capacity của profile ghi 10.
 - **Chứng nhận**: website đang hiện WRAP, SMETA 4-Pillar, GRS 4.0, Intertek GSV, Higg FSLM và bảng điểm Costco GMP. Intertek WCA đã hết hạn nên đang ẩn, khi có giấy mới thì bật lại trong mục "Chứng nhận".
 - **Chú thích ảnh máy móc**: kiểm tra lại tên từng máy trong mục "Máy móc thiết bị → Ảnh máy móc".
+
+## Cập nhật file hồ sơ năng lực (PDF)
+
+1. Mở `admin.html` → **Thông tin công ty** → thẻ **Hồ sơ năng lực (PDF)**.
+2. Bấm **Tải PDF lên**, chọn file PDF mới (nên dưới 40 MB).
+3. Bấm **Lưu thay đổi**. Sau 1–2 phút nút "Hồ sơ năng lực" trên đầu trang sẽ tải file mới.

@@ -30,6 +30,16 @@
   "whatsapp": "",
   "wechat": ""
  },
+ "profile": {
+  "show": true,
+  "file": "assets/files/BHAD-Profile.pdf",
+  "fileName": "BHAD-Garment-Profile.pdf",
+  "label": {
+   "en": "Company profile",
+   "vi": "Hồ sơ năng lực"
+  },
+  "updated": "2026-12-07"
+ },
  "hero": {
   "title": {
    "en": "Outerwear and apparel, made with care for global brands",

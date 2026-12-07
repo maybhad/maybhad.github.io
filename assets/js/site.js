@@ -256,10 +256,16 @@ function quote(){
   $('#quoteBg').style.backgroundImage = q.image ? `url("${String(q.image).replace(/["\\]/g,'')}")` : '';
   $('#quoteText').textContent = t(q.text); $('#quoteBy').textContent = t(q.author);
 }
+function profileBtn(){
+  const pf = C.profile || {}, on = pf.show !== false && !!pf.file, b = $('#profileBtn'), lbl = t(pf.label) || 'Profile';
+  b.hidden = !on; if (!on) return;
+  b.href = pf.file; b.setAttribute('download', pf.fileName || 'BHAD-Garment-Profile.pdf'); b.title = lbl + ' (PDF)'; b.setAttribute('aria-label', lbl + ' (PDF)');
+  $('#profileLbl').textContent = lbl;
+}
 function footer(){
-  const co = C.company || {};
+  const co = C.company || {}, pf = C.profile || {};
   $('#footNav').innerHTML = NAV.filter(k => C.sections?.[k]?.show !== false).map(k => `<a href="#${k}">${esc(u('nav')[k])}</a>`).join('');
-  $('#footCt').innerHTML = [co.phone && `<a href="${esc(telHref(co.phone))}">${esc(co.phone)}</a>`, co.hotline && `<a href="${esc(telHref(co.hotline))}">${esc(co.hotline)}${t(co.hotlineLabel) ? ' · ' + esc(t(co.hotlineLabel)) : ''}</a>`, co.email && `<a href="mailto:${esc(co.email)}">${esc(co.email)}</a>`, t(co.hours) && `<span>${esc(t(co.hours))}</span>`].filter(Boolean).join('');
+  $('#footCt').innerHTML = [co.phone && `<a href="${esc(telHref(co.phone))}">${esc(co.phone)}</a>`, co.hotline && `<a href="${esc(telHref(co.hotline))}">${esc(co.hotline)}${t(co.hotlineLabel) ? ' · ' + esc(t(co.hotlineLabel)) : ''}</a>`, co.email && `<a href="mailto:${esc(co.email)}">${esc(co.email)}</a>`, t(co.hours) && `<span>${esc(t(co.hours))}</span>`, pf.show !== false && pf.file && `<a href="${esc(pf.file)}" download="${esc(pf.fileName || 'BHAD-Garment-Profile.pdf')}">↓ ${esc(t(pf.label) || 'Profile')} (PDF)</a>`].filter(Boolean).join('');
   const wa = String(co.whatsapp||'').replace(/\D/g,'');
   $('#fab').innerHTML = (wa ? `<a class="wa" href="https://wa.me/${wa}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg></a>` : '')
     + (co.phone ? `<a href="${esc(telHref(co.phone))}" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>` : '')
@@ -281,7 +287,7 @@ function countUp(el){
 function render(){
   document.documentElement.lang = lang;
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
-  sections(); hero(); about(); highlights(); leaders(); capacity(); donut(); quote(); process(); gallery(); machines(); products(); certs(); contact(); footer(); showCounter();
+  sections(); hero(); about(); highlights(); leaders(); capacity(); donut(); quote(); process(); gallery(); machines(); products(); certs(); contact(); profileBtn(); footer(); showCounter();
   reveal();
 }
 
